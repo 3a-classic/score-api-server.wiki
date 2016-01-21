@@ -12,33 +12,33 @@
 
 ## Circle CI
 
-(Circle CI)[https://circleci.com/docs]
+[Circle CI](https://circleci.com/docs)
 
 テストとビルド用のcircleci
 buildの状態をバッジで確認できる
 
 ## COVERALLS
 
-(COVERALLS)[https://coveralls.io/]
+[COVERALLS](https://coveralls.io/)
 
 テストのカバレージ（網羅率）を表示してくれる
 
 ## Waffle
 
-(Waffle)[https://waffle.io/]
+[Waffle](https://waffle.io/)
 
 issueをkanban的に表示してくれる。
 
 
 ## Bitdeli Badge
 
-(Bitdeli)[https://d2weczhvl823v0.cloudfront.net/]
+[Bitdeli](https://d2weczhvl823v0.cloudfront.net/)
 
 Githubの使用状況を分析してくれる
 
 ## Gitter
 
-(Gitter)[https://gitter.im/]
+[Gitter](https://gitter.im/)
 
 オープンな質問場所
 
@@ -52,7 +52,7 @@ Githubの使用状況を分析してくれる
 
 自動生成ツール
 
-(skywinder/github-changelog-generator)[https://github.com/skywinder/github-changelog-generator]
+[skywinder/github-changelog-generator](https://github.com/skywinder/github-changelog-generator)
 
 ```bash
 $ sudo gem install github_changelog_generator
