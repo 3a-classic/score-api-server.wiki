@@ -20,5 +20,8 @@ $ docker cp ${dockerID}:/dump ./
 
 ```
 $ docker cp ./dump ${dockerID}:/dump
-$ docker run -it --link 3a-mongo:mongo --rm mongo sh -c 'exec mongorestore --host "$MONGO_PORT_27017_TCP_ADDR" --port "$MONGO_PORT_27017_TCP_PORT" --out ./dump/${database}'
+$ docker exec -it ${dockerID} bash
+$ mongorestore --db  ${database} ./dump/${database}
 ```
+
+databaseの名前の一致は必要条件
