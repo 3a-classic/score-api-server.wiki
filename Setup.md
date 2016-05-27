@@ -20,3 +20,11 @@ $ go get github.com/constabulary/gb/...
 $ gb vendor restore ./vendor/manifest
 $ gb build
 ```
+
+```
+$ sudo yum install nginx
+$ mv /usr/share/nginx/html /usr/share/nginx/html_bk
+$ git clone https://github.com/3a-classic/score-jq.git /usr/share/nginx/html
+$ sudo chkconfig nginx on
+$ sudo service nginx start
+```
