@@ -28,3 +28,5 @@ $ git clone https://github.com/3a-classic/score-jq.git /usr/share/nginx/html
 $ sudo chkconfig nginx on
 $ sudo service nginx start
 ```
+
+http://blog.sojiro.me/blog/2014/08/25/howto-install-ag-in-amazon-linux-ami/
